@@ -1,0 +1,58 @@
+Logging in build 2018.0.0.685 started at: Mon Nov 22 21:52:29 2021
+========================================
+
+==========
+Logging ended at: Mon Nov 22 21:52:37 2021
+
+Logging in build 2018.0.0.685 started at: Mon Nov 22 21:55:56 2021
+========================================
+
+==========
+Logging ended at: Mon Nov 22 21:55:57 2021
+
+Logging in build 2018.0.0.685 started at: Mon Nov 22 21:56:07 2021
+========================================
+
+==========
+Logging ended at: Mon Nov 22 21:56:07 2021
+
+Logging in build 2018.0.0.685 started at: Mon Nov 22 21:56:14 2021
+========================================
+[00:00:05.485] 21:56:20.737 | Error - IMS : No AdobeID signed in
+[00:04:05.688] 22:00:20.946 | quitWithUI:Quitting Application. Called by: 
+[00:04:05.688] 22:00:20.947 | Quitting Application after 4 minutes. Called by: 
+[00:04:07.829] Logging shutdown normally
+
+==========
+Logging ended at: Mon Nov 22 22:00:23 2021
+
+Logging in build 2018.0.0.685 started at: Mon Nov 22 22:03:00 2021
+========================================
+[00:00:05.750] 22:03:06.695 | Error - IMS : No AdobeID signed in
+[00:06:29.578] 22:09:30.517 | quitWithUI:Quitting Application. Called by: 
+[00:06:29.578] 22:09:30.520 | Quitting Application after 6.4 minutes. Called by: 
+[00:06:31.734] Logging shutdown normally
+
+==========
+Logging ended at: Mon Nov 22 22:09:32 2021
+
+Logging in build 2018.0.0.685 started at: Mon Nov 22 22:10:41 2021
+========================================
+[00:00:05.797] 22:10:47.682 | Error - IMS : No AdobeID signed in
+[00:00:19.125] 22:11:01.000 | quitWithUI:Quitting Application. Called by: 
+[00:00:19.125] 22:11:01.002 | Quitting Application after 0.3 minutes. Called by: 
+[00:00:21.125] Logging shutdown normally
+
+==========
+Logging ended at: Mon Nov 22 22:11:03 2021
+
+Logging in build 2018.0.0.685 started at: Mon Nov 22 22:11:06 2021
+========================================
+[00:00:05.422] 22:11:11.945 | Error - IMS : No AdobeID signed in
+[00:00:12.469] 22:11:18.990 | quitWithUI:Quitting Application. Called by: 
+[00:00:12.469] 22:11:18.992 | Quitting Application after 0.2 minutes. Called by: 
+[00:00:14.641] Logging shutdown normally
+
+==========
+Logging ended at: Mon Nov 22 22:11:21 2021
+

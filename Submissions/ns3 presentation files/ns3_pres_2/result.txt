@@ -1,0 +1,31 @@
+r 0.077914 
+OfdmRate6Mbps/NodeList/7/DeviceList/0/$ns3::WifiNetDevice/Phy/State/RxOk 
+ns3::WifiMacHeader (MGT_BEACON ToDS=0, FromDS=0, MoreFrag=0, Retry=0, MoreData=0 Duration/ID=0us, DA=ff:ff:ff:ff:ff:ff, SA=00:00:00:00:00:0a, BSSID=00:00:00:00:00:0a, FragNumber=0, SeqNumber=0) ns3::MgtProbeResponseHeader (ssid=ns-3-ssid, rates=[*6mbs 9mbs *12mbs 18mbs *24mbs 36mbs 48mbs 54mbs], ERP information=0|0|0, Extended Capabilities=0 , HT Capabilities=0|0|0|0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0  , HT Operation=0|0|0|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0  , VHT Capabilities=0|281470681808895 , VHT Operation=0|0|0|0 , HE Capabilities=0|0|0|0|0 , HE Operation=0|0) ns3::WifiMacTrailer ()
+
+r 0.120413 
+OfdmRate6Mbps/NodeList/6/DeviceList/0/$ns3::WifiNetDevice/Phy/State/RxOk 
+ns3::WifiMacHeader (MGT_ASSOCIATION_REQUEST ToDS=0, FromDS=0, MoreFrag=0, Retry=1, MoreData=0 Duration/ID=60us, DA=00:00:00:00:00:0a, SA=00:00:00:00:00:09, BSSID=00:00:00:00:00:0a, FragNumber=0, SeqNumber=0) ns3::MgtAssocRequestHeader (ssid=ns-3-ssid, rates=[6mbs 9mbs 12mbs 18mbs 24mbs 36mbs 48mbs 54mbs], Extended Capabilities=0 , HT Capabilities=0|0|0|0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0  , VHT Capabilities=0|281470681808895 , HE Capabilities=0|0|0|0|0) ns3::WifiMacTrailer ()
+
+r 0.120473 
+OfdmRate6Mbps/NodeList/5/DeviceList/0/$ns3::WifiNetDevice/Phy/State/RxOk 
+ns3::WifiMacHeader (CTL_ACK Duration/ID=0us, RA=00:00:00:00:00:09) ns3::WifiMacTrailer ()
+
+r 1.00315 
+OfdmRate6Mbps/NodeList/7/DeviceList/0/$ns3::WifiNetDevice/Phy/State/RxOk 
+ns3::WifiMacHeader (DATA ToDS=1, FromDS=0, MoreFrag=0, Retry=0, MoreData=0 Duration/ID=60us, DA=ff:ff:ff:ff:ff:ff, SA=00:00:00:00:00:08, BSSID=00:00:00:00:00:0a, FragNumber=0, SeqNumber=1) ns3::LlcSnapHeader (type 0x806) ns3::ArpHeader (request source mac: 00-06-00:00:00:00:00:08 source ipv4: 10.1.3.2 dest ipv4: 10.1.3.4) ns3::WifiMacTrailer ()
+
+
+
+
+r 1.00315 
+OfdmRate6Mbps/NodeList/7/DeviceList/0/$ns3::WifiNetDevice/Phy/State/RxOk 
+ns3::WifiMacHeader (DATA ToDS=1, FromDS=0, MoreFrag=0, Retry=0, MoreData=0 Duration/ID=60us, DA=ff:ff:ff:ff:ff:ff, SA=00:00:00:00:00:08, BSSID=00:00:00:00:00:0a, FragNumber=0, SeqNumber=1) ns3::LlcSnapHeader (type 0x806) 
+ns3::ArpHeader (request source mac: 00-06-00:00:00:00:00:08 source ipv4: 10.1.3.2 dest ipv4: 10.1.3.4) ns3::WifiMacTrailer ()
+
+
+r 1.01609 
+OfdmRate6Mbps/NodeList/6/DeviceList/0/$ns3::WifiNetDevice/Phy/State/RxOk 
+ns3::WifiMacHeader (DATA ToDS=1, FromDS=0, MoreFrag=0, Retry=0, MoreData=0 Duration/ID=60us, DA=00:00:00:00:00:0a, SA=00:00:00:00:00:09, BSSID=00:00:00:00:00:0a, FragNumber=0, SeqNumber=6) ns3::LlcSnapHeader (type 0x800) ns3::Ipv4Header (tos 0x0 DSCP Default ECN Not-ECT ttl 64 id 3 protocol 6 offset (bytes) 0 flags [none] length: 1076 10.1.3.3 > 10.1.2.4) 
+ns3::TcpHeader (49153 > 8080 [ACK] Seq=1 Ack=1 Win=32768 ns3::TcpOptionTS(1014;1011) ns3::TcpOptionEnd(EOL)) 
+Payload (size=1024) ns3::WifiMacTrailer ()
+
